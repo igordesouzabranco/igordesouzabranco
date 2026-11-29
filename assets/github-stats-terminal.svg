@@ -43,12 +43,12 @@
     <g class="a" style="animation-delay:1.90s">
       <text x="54" y="116" class="w">stars_earned</text>
       <line x1="200" y1="112" x2="320" y2="112" stroke="#2bff2b" stroke-opacity="0.35" stroke-dasharray="1 5" stroke-linecap="round"/>
-      <text x="345" y="116" text-anchor="end" class="g">17</text>
+      <text x="345" y="116" text-anchor="end" class="g">18</text>
     </g>
     <g class="a" style="animation-delay:2.05s">
       <text x="54" y="142" class="w">total_commits</text>
       <line x1="200" y1="138" x2="320" y2="138" stroke="#2bff2b" stroke-opacity="0.35" stroke-dasharray="1 5" stroke-linecap="round"/>
-      <text x="345" y="142" text-anchor="end" class="g">359</text>
+      <text x="345" y="142" text-anchor="end" class="g">360</text>
     </g>
     <g class="a" style="animation-delay:2.20s">
       <text x="54" y="168" class="w">pull_requests</text>
@@ -83,38 +83,38 @@
   <g class="a" style="animation-delay:4.3s">
     <text x="54" y="304" class="w s">JavaScript</text>
     <rect x="170" y="293" width="500" height="12" rx="2" fill="#0f2a0f"/>
-    <rect x="170" y="293" width="311.84" height="12" rx="2" fill="#2bff2b" filter="url(#glow)"><animate attributeName="width" from="0" to="311.84" dur="1s" begin="4.3s" fill="freeze"/></rect>
-    <text x="690" y="304" class="g s">62.37%</text>
+    <rect x="170" y="293" width="293.63" height="12" rx="2" fill="#2bff2b" filter="url(#glow)"><animate attributeName="width" from="0" to="293.63" dur="1s" begin="4.3s" fill="freeze"/></rect>
+    <text x="690" y="304" class="g s">58.73%</text>
   </g>
   <g class="a" style="animation-delay:4.5s">
     <text x="54" y="330" class="w s">CSS</text>
     <rect x="170" y="319" width="500" height="12" rx="2" fill="#0f2a0f"/>
-    <rect x="170" y="319" width="63.42" height="12" rx="2" fill="#1fe0a0" filter="url(#glow)"><animate attributeName="width" from="0" to="63.42" dur="1s" begin="4.5s" fill="freeze"/></rect>
-    <text x="690" y="330" class="g s">12.68%</text>
+    <rect x="170" y="319" width="64.63" height="12" rx="2" fill="#1fe0a0" filter="url(#glow)"><animate attributeName="width" from="0" to="64.63" dur="1s" begin="4.5s" fill="freeze"/></rect>
+    <text x="690" y="330" class="g s">12.93%</text>
   </g>
   <g class="a" style="animation-delay:4.7s">
-    <text x="54" y="356" class="w s">HTML</text>
+    <text x="54" y="356" class="w s">PHP</text>
     <rect x="170" y="345" width="500" height="12" rx="2" fill="#0f2a0f"/>
-    <rect x="170" y="345" width="45.66" height="12" rx="2" fill="#00d9ff" filter="url(#glow)"><animate attributeName="width" from="0" to="45.66" dur="1s" begin="4.7s" fill="freeze"/></rect>
-    <text x="690" y="356" class="g s">9.13%</text>
+    <rect x="170" y="345" width="49.84" height="12" rx="2" fill="#00d9ff" filter="url(#glow)"><animate attributeName="width" from="0" to="49.84" dur="1s" begin="4.7s" fill="freeze"/></rect>
+    <text x="690" y="356" class="g s">9.97%</text>
   </g>
   <g class="a" style="animation-delay:4.9s">
-    <text x="54" y="382" class="w s">Python</text>
+    <text x="54" y="382" class="w s">HTML</text>
     <rect x="170" y="371" width="500" height="12" rx="2" fill="#0f2a0f"/>
-    <rect x="170" y="371" width="37.39" height="12" rx="2" fill="#3aa0ff" filter="url(#glow)"><animate attributeName="width" from="0" to="37.39" dur="1s" begin="4.9s" fill="freeze"/></rect>
-    <text x="690" y="382" class="g s">7.48%</text>
+    <rect x="170" y="371" width="41.74" height="12" rx="2" fill="#3aa0ff" filter="url(#glow)"><animate attributeName="width" from="0" to="41.74" dur="1s" begin="4.9s" fill="freeze"/></rect>
+    <text x="690" y="382" class="g s">8.35%</text>
   </g>
   <g class="a" style="animation-delay:5.1s">
-    <text x="54" y="408" class="w s">PHP</text>
+    <text x="54" y="408" class="w s">Python</text>
     <rect x="170" y="397" width="500" height="12" rx="2" fill="#0f2a0f"/>
-    <rect x="170" y="397" width="24.20" height="12" rx="2" fill="#7a7cff" filter="url(#glow)"><animate attributeName="width" from="0" to="24.20" dur="1s" begin="5.1s" fill="freeze"/></rect>
-    <text x="690" y="408" class="g s">4.84%</text>
+    <rect x="170" y="397" width="34.17" height="12" rx="2" fill="#7a7cff" filter="url(#glow)"><animate attributeName="width" from="0" to="34.17" dur="1s" begin="5.1s" fill="freeze"/></rect>
+    <text x="690" y="408" class="g s">6.83%</text>
   </g>
   <g class="a" style="animation-delay:5.3s">
     <text x="54" y="434" class="w s">EJS</text>
     <rect x="170" y="423" width="500" height="12" rx="2" fill="#0f2a0f"/>
-    <rect x="170" y="423" width="8.65" height="12" rx="2" fill="#b36bff" filter="url(#glow)"><animate attributeName="width" from="0" to="8.65" dur="1s" begin="5.3s" fill="freeze"/></rect>
-    <text x="690" y="434" class="g s">1.73%</text>
+    <rect x="170" y="423" width="7.91" height="12" rx="2" fill="#b36bff" filter="url(#glow)"><animate attributeName="width" from="0" to="7.91" dur="1s" begin="5.3s" fill="freeze"/></rect>
+    <text x="690" y="434" class="g s">1.58%</text>
   </g>
 
   <g class="a" style="animation-delay:5.8s" filter="url(#glow)">
@@ -122,6 +122,6 @@
     <rect x="142" y="452" width="9" height="16" fill="#2bff2b">
       <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
     </rect>
-    <text x="170" y="466" class="d s"># atualizado em 28/11/2026</text>
+    <text x="170" y="466" class="d s"># atualizado em 29/11/2026</text>
   </g>
 </svg>
