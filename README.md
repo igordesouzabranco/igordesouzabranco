@@ -32,7 +32,7 @@ igor@dev:~$ echo $MASCOTE
 ## `~/stack`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,ts,java,html,css,php&theme=dark" alt="Linguagens" /><br />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,java,html,css,php,rust&theme=dark" alt="Linguagens" /><br />
   <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,flask,react,nextjs,laravel&theme=dark" alt="Frameworks" /><br />
   <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb&theme=dark" alt="Bancos de dados" /><br />
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,netlify&theme=dark" alt="Ferramentas" />
