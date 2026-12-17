@@ -35,7 +35,7 @@ igor@dev:~$ echo $MASCOTE
   <img src="https://skillicons.dev/icons?i=py,js,ts,java,html,css,php,rust&theme=dark" alt="Linguagens" /><br />
   <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,flask,react,nextjs,laravel&theme=dark" alt="Frameworks" /><br />
   <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb&theme=dark" alt="Bancos de dados" /><br />
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,netlify&theme=dark" alt="Ferramentas" />
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,linux,netlify,vercel&theme=dark" alt="Ferramentas" />
 </p>
 
 <br />
