@@ -8,7 +8,7 @@
 
 ```bash
 igor@dev:~$ whoami
-> dev em início de carreira · Python & JavaScript
+> dev em início de carreira · Backend & API development
 
 igor@dev:~$ cat prioridades.txt
 > código simples · funcional · atenção aos detalhes · foco no usuário
