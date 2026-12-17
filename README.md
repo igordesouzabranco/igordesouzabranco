@@ -114,8 +114,7 @@ igor@dev:~$ echo $MASCOTE
 ```yaml
 estudando:
   - Técnico em Desenvolvimento de Sistemas (SENAC)
-  - CS50
-  - JavaScript & TypeScript
+  - Rust
   - PHP
 trabalhando: jovem aprendiz na Appmax
 construindo:
