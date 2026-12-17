@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="igor@dev: dev em início de carreira, Python e JavaScript" width="100%" />
+  <img src="./assets/hero.svg" alt="igor@dev: dev em início de carreira, Backend - APIs" width="100%" />
 </div>
 
 <br />
